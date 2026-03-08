@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Congratulation</title>
+</head>
+<body>
+    <div id="envelopePage">
+
+    <div class="envelope" onclick="openEnvelope()">
+
+    <div class="flap"></div>
+
+    <div class="letter">
+    <p>กดเพื่อเปิด</p>
+    </div>
+
+    </div>
+
+    </div>
+    
+    <canvas id="stars"></canvas>
+    <div class="content-con" id="popup">
+        <div class="text-con">
+            <h1 class="congrat">Crongratulation</h1>
+            <h1>นิสิต ม.เกษตรตัวน้อยย</h1>
+        </div>
+        <div class="img-con">
+            <img src="/img/52.1.jpg" alt="">
+        </div>
+        <div class="text-con">
+            <h1>  
+ขอให้อนาคตสดใสเหมือนรอยยิ้มของเธอเสมอ</h1>
+        </div>
+        <div class="button-con" id="page2">
+            <button onclick="showQuestion()">มีไรจะบอก</button>
+        </div>
+        
+        <div id="page3" class="hidden">
+
+            <h2>เป็นแฟนกันมั้ย😗😗</h2>
+
+            
+            <button class="yes" onclick="yes()">ตกลง</button>
+            <button class="no" onmouseover="moveButton(this)">ไม่</button>
+            
+
+        </div>
+        
+        <div id="page4" class="hidden">
+            
+            <p>มาอยู่ด้วยกับข้าไปนานๆนะะ</p>
+
+        </div>
+        <audio id="music">
+        <source src="music/ssstik.io_1772906775435.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
